@@ -1,4 +1,4 @@
-Welcome to the lotgd wiki!
+Welcome to the LotGD +nb Source Code wiki!
 
 Current status:
 
